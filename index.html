@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Bisma Qureshi Portfolio</title>
+
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&family=Playfair+Display:ital,wght@0,400;1,500;1,600&display=swap');
+
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+}
+
+body{
+  background: linear-gradient(to right, #fff0f5, #ffffff);
+  color:#444;
+  line-height:1.7;
+  font-family: 'Poppins', sans-serif;
+}
+
+/* HEADER */
+
+header{
+  background: linear-gradient(135deg, #ffb6c1, #ffc0cb);
+  color:white;
+  text-align:center;
+  padding:50px 20px;
+  box-shadow:0 4px 15px rgba(255,182,193,0.4);
+}
+
+header h1{
+  font-size:48px;
+  font-family: 'Playfair Display', serif;
+  font-style: italic;
+  margin-bottom:10px;
+}
+
+header p{
+  font-size:18px;
+  font-style: italic;
+}
+
+
+   .container{
+  width:90%;
+  max-width:1100px;
+  margin:40px auto;
+}
+
+/* SECTIONS */
+
+section{
+  background:white;
+  padding:30px;
+  margin-bottom:25px;
+  border-radius:18px;
+  box-shadow:0 5px 18px rgba(255,192,203,0.2);
+  transition:0.3s ease;
+}
+
+section:hover{
+  transform:translateY(-5px);
+}
+
+h2{
+  color:#ff69b4;
+  margin-bottom:18px;
+  font-family: 'Playfair Display', serif;
+  font-style: italic;
+  font-size:30px;
+  border-bottom:2px solid #ffc0cb;
+  display:inline-block;
+  padding-bottom:5px;
+}
+
+/* SKILLS */
+
+.skills{
+  display:flex;
+  flex-wrap:wrap;
+  gap:14px;
+}
+
+.skill{
+  background:#ffb6c1;
+  color:white;
+  padding:10px 18px;
+  border-radius:25px;
+  font-size:14px;
+  font-style: italic;
+  transition:0.3s;
+}
+
+.skill:hover{
+  background:#ff69b4;
+  cursor:pointer;
+}
+
+/* EXPERIENCE */
+
+.experience-item{
+  margin-bottom:25px;
+}
+
+.experience-item h3{
+  color:#ff69b4;
+  margin-bottom:5px;
+  font-style: italic;
+}
+
+/* CONTACT */
+
+.contact p{
+  margin:10px 0;
+  font-size:16px;
+}
+
+/* FOOTER */
+
+footer{
+  background:#ffc0cb;
+  color:white;
+  text-align:center;
+  padding:18px;
+  margin-top:30px;
+  font-style: italic;
+}
+
+/* RESPONSIVE */
+
+@media(max-width:768px){
+
+  header h1{
+    font-size:36px;
+  }
+
+  h2{
+    font-size:24px;
+  }
+
+}
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Bisma Qureshi</h1>
+    <p>Digital Marketer | Backend Web Developer | IT Student</p>
+  </header>
+
+  <div class="container">
+
+    <!-- BIO SECTION -->
+    <section>
+      <h2>About Me</h2>
+      <p>
+        Passionate IT professional with a focus on Backend Web Development using Laravel and PHP.
+        Alongside technical expertise, I have hands-on experience in Digital Marketing and Social Media Management.
+        Skilled in combining technical understanding with marketing expertise to deliver smart and user-focused digital solutions.
+      </p>
+    </section>
+
+    <!-- SKILLS SECTION -->
+    <section>
+      <h2>Skills</h2>
+
+      <div class="skills">
+        <div class="skill">Laravel PHP</div>
+        <div class="skill">Backend Development</div>
+        <div class="skill">WordPress</div>
+        <div class="skill">Digital Marketing</div>
+        <div class="skill">SEO</div>
+        <div class="skill">Social Media Marketing</div>
+        <div class="skill">Performance Marketing</div>
+        <div class="skill">Brand Management</div>
+        <div class="skill">SQA Basics</div>
+        <div class="skill">Facebook Ads</div>
+      </div>
+    </section>
+
+    <!-- EXPERIENCE SECTION -->
+    <section>
+      <h2>Experience</h2>
+
+      <div class="experience-item">
+        <h3>Digital Marketing Trainer</h3>
+        <p><strong>Al-Khidmat (BanoQabil)</strong> | 2025 - Present</p>
+
+        <p>
+          Conduct interactive training sessions on SEO, Google Ads, Facebook Ads,
+          and content strategy. Designed practical workshops and mentored students
+          in building digital marketing portfolios.
+        </p>
+      </div>
+
+      <div class="experience-item">
+        <h3>Digital Marketing Internee</h3>
+        <p><strong>SWP Agency</strong> | 2025</p>
+
+        <p>
+          Assisted in planning and optimizing Facebook Ads campaigns, audience targeting,
+          campaign reporting, and website development. Collaborated with the marketing team
+          to improve ROI and digital campaign performance.
+        </p>
+      </div>
+
+    </section>
+
+    <!-- EDUCATION SECTION -->
+    <section>
+      <h2>Education</h2>
+
+      <p><strong>Bachelor of Information Technology</strong> — Benazir Bhutto Shaheed University (2023-2027)</p>
+      <br>
+      <p><strong>Digital Marketing & Brand Management</strong> — IBA University (2023-2024)</p>
+      <br>
+      <p><strong>Intermediate Education</strong> — Fatima Jinnah College (2020-2021)</p>
+      <br>
+      <p><strong>Matriculation</strong> — Saqib Rose Academy (2018-2019)</p>
+
+    </section>
+
+    <!-- CONTACT SECTION -->
+    <section class="contact">
+      <h2>Contact Information</h2>
+
+      <p><strong>Email:</strong> bismabintequreshi@gmail.com</p>
+      <p><strong>Phone:</strong> +92 349 3620617</p>
+      <p><strong>Portfolio:</strong> My Portfolio</p>
+    </section>
+
+  </div>
+
+  <footer>
+    <p>© 2026 Bisma Qureshi | Personal Portfolio</p>
+  </footer>
+
+</body>
+</html>
